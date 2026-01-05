@@ -92,7 +92,7 @@ A sequence diagram representing the flow of order ingestion is provided below.
 ```mermaid
 flowchart TD
   Client[Client] -->|POST /orders| Controller[OrderController.placeOrder]
-  Controller -->|@RequestBody| Deserialize[Deserialize JSON -> OrderRequest]
+  Controller -->|"@RequestBody"| Deserialize[Deserialize JSON -> OrderRequest]
   Deserialize --> Validate[Validate OrderRequest]
   Validate -->|valid| Service[OrderService.createOrder]
   Validate -->|invalid| BadReq[400 Bad Request\nError response]
