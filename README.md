@@ -72,7 +72,7 @@ The REST endpoint response will include the order details along with its status.
 }
 ```
 
-The application will process the order and update its status based on the payment outcome. If the payment is authorized, the order status will change to `COMPLETED`. If the payment is rejected, the order status will change to `CANCELLED`.
+The application will process the order and update its status based on the payment outcome. If the payment is authorized, the order status will change to `CONFIRMED`. If the payment is rejected, the order status will change to `CANCELLED`.
 
 In order for you to see the changed order status, the Payment Microservice must be running as well. You can find the Payment Microservice repository [here](https://github.com/Anita-Liberatore/payment-ms-saga-pattern-example)
 
